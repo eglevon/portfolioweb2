@@ -1,5 +1,5 @@
-import { placeholders } from '../placeholders';
-import type { Translation } from '../types';
+import { placeholders } from './placeholders';
+import type { Translation } from './types';
 
 export const en: Translation = {
     controls: {

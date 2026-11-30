@@ -4,8 +4,8 @@ import type { Translation } from './types';
 export const cs = {
     controls: {
         language: 'Vyberte jazyk',
-        menu: 'Tlačítko nabídky',
-        theme: 'Tmavý/světlý režim',
+        menu: 'Otevřít navigační menu',
+        theme: 'Přepnout tmavý/světlý režim',
         logo: 'Logo',
     },
     nav: {
@@ -22,7 +22,7 @@ export const cs = {
         paragraphs: placeholders.intro,
     },
     skills: {
-        title: 'Dovednosti',
+        title: 'Technologie',
     },
     work: {
         title: 'Pracovní zkušenosti',
@@ -49,7 +49,7 @@ export const cs = {
         title: 'Vzdělání',
         items: {
             self: {
-                title: 'Samostudium webového vývoje',
+                title: 'Samostatné studium vývoje webových aplikací',
                 period: '2021 – 2022',
             },
             course: {
@@ -76,7 +76,7 @@ export const cs = {
     contact: {
         title: 'Kontakt',
         location: 'Česká republika',
-        locationLabel: 'Poloha',
+        locationLabel: 'Lokalita',
         channels: {
             email: 'E-mail: ev@gmail.com',
             linkedin: 'LinkedIn',

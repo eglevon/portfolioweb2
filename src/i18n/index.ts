@@ -1,5 +1,5 @@
 import { cs } from './cs';
-import { en } from './locales/en';
+import { en } from './en';
 import type { Language } from './languages';
 import type { Translation } from './types';
 
