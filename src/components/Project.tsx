@@ -18,7 +18,7 @@ function Project({ title, link, img, description, tech, repo }: ProjectProps) {
     return (
         <li className={styles.project}>
             <h3>{title}</h3>
-            <a href={link} target='_blank' className={styles.imageLink}>
+            <a href={link} target='_blank' rel='noopener noreferrer' className={styles.imageLink}>
                 <img src={img} alt={title} className={styles.image} />
             </a>
             <p>{description}</p>
@@ -27,9 +27,9 @@ function Project({ title, link, img, description, tech, repo }: ProjectProps) {
                     <li key={item}>{item}</li>
                 ))}
             </ul>
-            <a href={repo} target='_blank' className={styles.link}>
+            <a href={repo} target='_blank' rel='noopener noreferrer' className={styles.link}>
                 {t.projects.repo}
-                <img src={isDarkMode ? '/arrow-right-light.svg' : '/arrow-right.svg'} />
+                <img src={isDarkMode ? '/arrow-right-light.svg' : '/arrow-right.svg'} alt='' />
             </a>
         </li>
     );

@@ -28,7 +28,7 @@ function Work() {
                                 <li key={point}>{point}</li>
                             ))}
                             <li>
-                                <a href={job.href} target='_blank' className={styles.link}>
+                                <a href={job.href} target='_blank' rel='noopener noreferrer' className={styles.link}>
                                     {details.website}
                                     <img src={isDarkMode ? '/arrow-right-light.svg' : '/arrow-right.svg'} alt={details.websiteAlt} />
                                 </a>

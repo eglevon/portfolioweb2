@@ -11,7 +11,7 @@ function Socials() {
         <ul className={styles.socials}>
             {socials.map((social) => (
                 <li key={social.name}>
-                    <a href={social.link} target='_blank'>
+                    <a href={social.link} target='_blank' rel='noopener noreferrer'>
                         <img src={social.img} alt={social.name} />
                     </a>
                 </li>
