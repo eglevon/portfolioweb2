@@ -11,7 +11,7 @@ function Skill({ name, img, imgDark }: SkillProps) {
 
     return (
         <li>
-            <img src={isDarkMode ? imgDark : img} alt={name} />
+            <img src={isDarkMode ? imgDark : img} alt='' />
             <span>{name}</span>
         </li>
     );

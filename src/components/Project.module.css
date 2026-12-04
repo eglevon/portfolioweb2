@@ -33,7 +33,8 @@
     row-gap: 0.8rem;
 
     & li {
-        color: var(--color-light--1);
+        /* Lighter than --color-light--1 so the text meets the 4.5:1 contrast minimum. */
+        color: var(--color-light--2);
         font-weight: 500;
 
         padding: 0.3rem;
@@ -41,6 +42,11 @@
         border: 1px solid var(--color-blue--1);
         border-radius: 9px 9px 9px 9px;
     }
+}
+
+/* In dark mode --color-light--2 turns dark and would fall below 4.5:1, while --color-light--1 passes. */
+:global(.dark) .list li {
+    color: var(--color-light--1);
 }
 
 .link {

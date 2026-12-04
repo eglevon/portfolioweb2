@@ -24,9 +24,11 @@ describe('ContactPage', () => {
         localStorage.setItem('isDarkMode', 'true');
         renderWithProviders(<ContactPage />);
 
-        expect(screen.getByRole('img', { name: /email/i })).toHaveAttribute('src', '/envelope-icon-light.svg');
-        expect(screen.getByRole('img', { name: 'LinkedIn' })).toHaveAttribute('src', '/linkedin-light.svg');
-        expect(screen.getByRole('img', { name: 'GitHub' })).toHaveAttribute('src', '/github-light.svg');
+        // The channel icons are decorative (alt=''), so find them through their links.
+        const iconIn = (name: RegExp) => screen.getByRole('link', { name }).querySelector('img');
+        expect(iconIn(/email/i)).toHaveAttribute('src', '/envelope-icon-light.svg');
+        expect(iconIn(/linkedin/i)).toHaveAttribute('src', '/linkedin-light.svg');
+        expect(iconIn(/github/i)).toHaveAttribute('src', '/github-light.svg');
         expect(screen.getByRole('img', { name: 'Location' })).toHaveAttribute('src', '/location-light.svg');
     });
 });

@@ -81,7 +81,7 @@ function PageNav() {
                             <a href={nav.link} onClick={handleClose}>
                                 <picture className={isDarkMode ? styles.dark : ''}>
                                     {'imgDark' in nav && <source media='(min-width: 36rem)' srcSet={nav.imgDark} />}
-                                    <img src={nav.img} alt={label} /> <p className={styles.text}>{label}</p>
+                                    <img src={nav.img} alt='' /> <p className={styles.text}>{label}</p>
                                 </picture>
                             </a>
                         </li>
